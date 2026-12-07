@@ -1,0 +1,6 @@
+upstox-python-sdk
+numpy
+pandas
+python-dotenv
+requests
+
